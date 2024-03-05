@@ -8,7 +8,7 @@
     It's a draw!
 </h2>
 
-<main>
+<main *ngIf="!winner">
     <app-square *ngFor="let val of squares; let i=index" [val]="val" (click)="move(i)">
         {{ val }}
     </app-square>
